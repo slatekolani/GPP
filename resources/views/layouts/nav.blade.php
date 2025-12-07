@@ -1,9 +1,666 @@
+<!-- Navigation -->
+<style>
+    /* ===== NAVIGATION STYLES ONLY ===== */
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        z-index: 1000;
+        transition: all 0.3s ease;
+    }
+
+    .nav-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 0;
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+        overflow: hidden;
+        padding: 0 20px;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        gap: 12px;
+        z-index: 1001;
+        flex-shrink: 0;
+    }
+
+    .logo-image {
+        height: 60px;
+        width: auto;
+        max-width: 120px;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+    }
+
+    .logo:hover .logo-image {
+        transform: scale(1.05);
+    }
+
+    .logo-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.2;
+        flex-shrink: 0;
+    }
+
+    .logo-text .green {
+        color: #2E7D32;
+        font-weight: 700;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+    }
+
+    .logo-text .planet {
+        color: #1B5E20;
+        font-weight: 600;
+        font-size: 18px;
+        letter-spacing: 0.5px;
+    }
+
+    .logo-text .plan {
+        color: #2E8B57;
+        font-weight: 500;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    /* Desktop Navigation */
+    .nav-menu {
+        flex: 1;
+        margin: 0 40px;
+        display: flex;
+        justify-content: center;
+        max-width: 100%;
+    }
+
+    .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .nav-links > li {
+        position: relative;
+        flex-shrink: 0;
+    }
+
+    .nav-links > li > a {
+        text-decoration: none;
+        color: #424242;
+        font-weight: 500;
+        padding: 10px 16px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 100%;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .nav-links > li > a:hover,
+    .nav-links > li > a.active {
+        color: #2E7D32;
+        background: rgba(46, 125, 50, 0.1);
+    }
+
+    /* Dropdown Menu */
+    .dropdown {
+        position: relative;
+    }
+
+    .dropdown-menu {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        min-width: 220px;
+        max-width: 90vw;
+        background: #FFFFFF;
+        border-radius: 12px;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+        padding: 10px 0;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+        z-index: 1001;
+        overflow: hidden;
+    }
+
+    .dropdown:hover .dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .dropdown-menu a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 20px;
+        color: #424242;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        white-space: normal;
+        word-wrap: break-word;
+    }
+
+    .dropdown-menu a i {
+        width: 16px;
+        text-align: center;
+        flex-shrink: 0;
+    }
+
+    .dropdown-menu a:hover {
+        background: rgba(46, 125, 50, 0.1);
+        color: #2E7D32;
+    }
+
+    /* Mega Dropdown */
+    .mega-dropdown {
+        position: static !important;
+    }
+
+    .mega-menu {
+        position: absolute;
+        left: 0;
+        right: 0;
+        background: #FFFFFF;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+        border-radius: 12px;
+        padding: 30px;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+        z-index: 1001;
+        margin-top: 10px;
+        width: 100%;
+        max-width: 100vw;
+        overflow: hidden;
+    }
+
+    .mega-dropdown:hover .mega-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .mega-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .mega-column h4 {
+        color: #2E7D32;
+        margin-bottom: 15px;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        word-wrap: break-word;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .mega-column a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 0;
+        color: #424242;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        word-wrap: break-word;
+        max-width: 100%;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .mega-column a i {
+        width: 16px;
+        text-align: center;
+        flex-shrink: 0;
+    }
+
+    .mega-column a:hover {
+        color: #2E7D32;
+        padding-left: 10px;
+    }
+
+    /* Action Buttons */
+    .nav-actions {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        flex-shrink: 0;
+    }
+
+    .btn-donate, .btn-join {
+        padding: 10px 20px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+        flex-shrink: 0;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+    }
+
+    .btn-donate {
+        background: linear-gradient(135deg, #2E7D32, #4CAF50);
+        color: #FFFFFF;
+    }
+
+    .btn-donate:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    }
+
+    .btn-join {
+        background: transparent;
+        color: #2E7D32;
+        border: 2px solid #2E7D32;
+    }
+
+    .btn-join:hover {
+        background: rgba(46, 125, 50, 0.1);
+        transform: translateY(-2px);
+    }
+
+    /* Mobile Toggle Button */
+    .mobile-toggle {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 24px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        z-index: 1001;
+        position: relative;
+        flex-shrink: 0;
+    }
+
+    .mobile-toggle .bar {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background: #2E7D32;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+    }
+
+    .mobile-toggle.active .bar:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+    }
+
+    .mobile-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .mobile-toggle.active .bar:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+
+    /* Mobile Menu */
+    .mobile-menu {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        max-width: 100vw;
+        height: 100vh;
+        background: #FFFFFF;
+        z-index: 1000;
+        transition: left 0.5s ease;
+        overflow-y: auto;
+        overflow-x: hidden;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .mobile-menu.active {
+        left: 0;
+    }
+
+    .mobile-menu-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        border-bottom: 1px solid #E0E0E0;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .close-menu {
+        background: none;
+        border: none;
+        font-size: 28px;
+        color: #424242;
+        cursor: pointer;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+        flex-shrink: 0;
+    }
+
+    .close-menu:hover {
+        color: #2E7D32;
+        transform: rotate(90deg);
+    }
+
+    .mobile-menu-content {
+        padding: 20px;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .mobile-menu-content ul {
+        list-style: none;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .mobile-menu-content > ul > li {
+        margin-bottom: 10px;
+        width: 100%;
+    }
+
+    .mobile-menu-content a {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 16px;
+        color: #424242;
+        text-decoration: none;
+        font-weight: 500;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        background: rgba(46, 125, 50, 0.03);
+        border: 1px solid rgba(46, 125, 50, 0.1);
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        word-wrap: break-word;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .mobile-menu-content a:hover,
+    .mobile-menu-content a.active {
+        background: linear-gradient(135deg, #2E7D32, #4CAF50);
+        color: #FFFFFF;
+        border-color: transparent;
+    }
+
+    .mobile-dropdown-toggle {
+        width: 100%;
+        cursor: pointer;
+    }
+
+    .mobile-dropdown-toggle i {
+        transition: transform 0.3s ease;
+    }
+
+    .mobile-submenu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+        margin-top: 8px;
+        padding-left: 20px;
+        width: 100%;
+    }
+
+    .mobile-submenu.active {
+        max-height: 1000px;
+    }
+
+    .mobile-submenu a {
+        padding: 12px 16px;
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+
+    .mobile-menu-footer {
+        padding: 20px;
+        border-top: 1px solid #E0E0E0;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .mobile-actions {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 20px;
+        width: 100%;
+    }
+
+    .btn-mobile-donate,
+    .btn-mobile-contact {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 14px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        min-width: 0;
+        word-wrap: break-word;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .btn-mobile-donate {
+        background: linear-gradient(135deg, #2E7D32, #4CAF50);
+        color: #FFFFFF;
+    }
+
+    .btn-mobile-contact {
+        background: transparent;
+        color: #2E7D32;
+        border: 2px solid #2E7D32;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .social-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #FFFFFF;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        flex-shrink: 0;
+        font-size: 18px;
+    }
+
+    .social-icon.facebook { background: #3b5998; }
+    .social-icon.twitter { background: #1da1f2; }
+    .social-icon.instagram { background: #e4405f; }
+    .social-icon.linkedin { background: #0077b5; }
+
+    .social-icon:hover {
+        transform: translateY(-3px) scale(1.05);
+    }
+
+    /* ===== RESPONSIVE STYLES ===== */
+    @media (max-width: 1200px) {
+        .nav-container {
+            max-width: 960px;
+        }
+
+        .nav-menu {
+            margin: 0 20px;
+        }
+
+        .nav-links {
+            gap: 8px;
+        }
+
+        .nav-links > li > a {
+            padding: 10px 14px;
+            font-size: 0.9rem;
+        }
+    }
+
+    @media (max-width: 1024px) {
+        .nav-container {
+            max-width: 720px;
+        }
+
+        .mega-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        /* Prevent horizontal overflow */
+        body, html {
+            overflow-x: hidden !important;
+            width: 100% !important;
+        }
+
+        /* Hide desktop navigation */
+        .nav-menu,
+        .nav-actions {
+            display: none !important;
+        }
+
+        /* Show mobile toggle */
+        .mobile-toggle {
+            display: flex !important;
+        }
+
+        .nav-container {
+            padding: 12px 0;
+            max-width: 100%;
+        }
+
+        .logo-image {
+            height: 100px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .nav-container {
+            padding: 0 15px;
+        }
+
+        .logo-image {
+            height: 100px;
+        }
+
+        .mobile-menu-content a {
+            padding: 12px 14px;
+            font-size: 0.95rem;
+        }
+
+        .mobile-actions {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn-mobile-donate,
+        .btn-mobile-contact {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .mega-grid {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+    }
+
+    @media (max-width: 360px) {
+        .logo-image {
+            height: 100px;
+        }
+
+        .mobile-toggle {
+            width: 26px;
+            height: 20px;
+        }
+
+        /* Force all text to break properly */
+        h1, h2, h3, h4, h5, h6, p, span, a, li {
+            word-break: break-word;
+            overflow-wrap: break-word;
+        }
+    }
+
+    /* Landscape Mobile */
+    @media (max-width: 768px) and (orientation: landscape) {
+        .mobile-menu {
+            overflow-y: auto;
+        }
+    }
+
+    /* Fix for very wide screens */
+    @media (min-width: 1400px) {
+        .mega-menu {
+            max-width: 1400px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-10px);
+        }
+
+        .mega-dropdown:hover .mega-menu {
+            transform: translateX(-50%) translateY(0);
+        }
+    }
+</style>
+
 <nav class="navbar">
     <div class="container">
         <div class="nav-container">
             <!-- Logo -->
             <a href="{{route('home')}}" class="logo">
-                    <img src="{{ asset('/Logo/Green Plant Plan Logo.png') }}" alt="Green Planet Plan Logo" style="width:30%;height:30%">
+                <img src="{{ asset('/Logo/Green Plant Plan Logo.png') }}" alt="Green Planet Plan Logo" class="logo-image">
 
             </a>
 
@@ -12,14 +669,21 @@
                 <ul class="nav-links">
                     <li><a href="{{route('home')}}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Home</a></li>
 
-                    <li class="dropdown">
-                        <a href="#" class="{{ request()->routeIs('about') ? 'active' : '' }}">
+                    <li class="dropdown mega-dropdown">
+                        <a href="#">
                             About Us <i class="fas fa-chevron-down"></i>
                         </a>
-                        <div class="dropdown-menu">
-                            <a href="{{route('ourStory')}}">Our Story</a>
-                            <a href="{{route('mission_vision')}}">Mission & Vision</a>
-                            <a href="{{route('ourTeam')}}">Our Team</a>
+                        <div class="mega-menu">
+                            <div class="container">
+                                <div class="mega-grid">
+                                    <div class="mega-column">
+                                        <h4><i class="fas fa-info-circle"></i>About Us</h4>
+                                        <a href="{{route('ourStory')}}"><i class="fas fa-book"></i>Our Story</a>
+                                        <a href="{{route('mission_vision')}}"><i class="fas fa-bullseye"></i>Mission & Vision</a>
+                                        <a href="{{route('ourTeam')}}"><i class="fas fa-users"></i>Our Team</a>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </li>
 
@@ -31,32 +695,32 @@
                             <div class="container">
                                 <div class="mega-grid">
                                     <div class="mega-column">
-                                        <h4>Our Projects</h4>
-                                        <a href="{{ route('work') }}#projects">All Projects</a>
-                                        <a href="{{ route('work') }}#projects">Kilimanjaro Forest Renaissance</a>
-                                        <a href="{{ route('work') }}#projects">Lead-Free Futures</a>
-                                        <a href="{{ route('work') }}#projects">Clean Cooking Initiative</a>
-                                        <a href="{{ route('work') }}#projects">Rivers of Renewal</a>
-                                        <a href="{{ route('work') }}#projects">Solar Horizons</a>
-                                        <a href="{{ route('work') }}#projects">Blue Horizons Initiative</a>
+                                        <h4><i class="fas fa-project-diagram"></i>Our Projects</h4>
+                                        <a href="{{ route('work') }}#projects"><i class="fas fa-list"></i>All Projects</a>
+                                        <a href="{{ route('work') }}#projects"><i class="fas fa-mountain"></i>Kilimanjaro Forest Renaissance</a>
+                                        <a href="{{ route('work') }}#projects"><i class="fas fa-shield-alt"></i>Lead-Free Futures</a>
+                                        <a href="{{ route('work') }}#projects"><i class="fas fa-fire"></i>Clean Cooking Initiative</a>
+                                        <a href="{{ route('work') }}#projects"><i class="fas fa-water"></i>Rivers of Renewal</a>
+                                        <a href="{{ route('work') }}#projects"><i class="fas fa-sun"></i>Solar Horizons</a>
+                                        <a href="{{ route('work') }}#projects"><i class="fas fa-fish"></i>Blue Horizons Initiative</a>
                                     </div>
                                     <div class="mega-column">
-                                        <h4>Campaigns</h4>
-                                        <a href="{{ route('work') }}#campaigns">All Campaigns</a>
-                                        <a href="{{ route('work') }}#campaigns">#GreenKiliChallenge</a>
-                                        <a href="{{ route('work') }}#campaigns">Lead-Free Homes</a>
-                                        <a href="{{ route('work') }}#campaigns">Clean Cooking Revolution</a>
-                                        <a href="{{ route('work') }}#campaigns">Youth Climate Vanguard</a>
-                                        <a href="{{ route('work') }}#campaigns">EcoSchools Network</a>
+                                        <h4><i class="fas fa-bullhorn"></i>Campaigns</h4>
+                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-list"></i>All Campaigns</a>
+                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-hashtag"></i>#GreenKiliChallenge</a>
+                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-home"></i>Lead-Free Homes</a>
+                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-utensils"></i>Clean Cooking Revolution</a>
+                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-user-graduate"></i>Youth Climate Vanguard</a>
+                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-school"></i>EcoSchools Network</a>
                                     </div>
                                     <div class="mega-column">
-                                        <h4>Thematic Areas</h4>
-                                        <a href="{{ route('work') }}#thematic-areas">All Thematic Areas</a>
-                                        <a href="{{ route('work') }}#thematic-areas">Climate Resilience</a>
-                                        <a href="{{ route('work') }}#thematic-areas">Ecosystem Restoration</a>
-                                        <a href="{{ route('work') }}#thematic-areas">Renewable Energy</a>
-                                        <a href="{{ route('work') }}#thematic-areas">Environmental Health</a>
-                                        <a href="{{ route('work') }}#thematic-areas">Youth & Women Engagement</a>
+                                        <h4><i class="fas fa-sitemap"></i>Thematic Areas</h4>
+                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-list"></i>All Thematic Areas</a>
+                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-cloud-sun"></i>Climate Resilience</a>
+                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-tree"></i>Ecosystem Restoration</a>
+                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-solar-panel"></i>Renewable Energy</a>
+                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-heartbeat"></i>Environmental Health</a>
+                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-hands-helping"></i>Youth & Women Engagement</a>
                                     </div>
                                 </div>
                             </div>
@@ -90,16 +754,9 @@
 <!-- Mobile Navigation Menu -->
 <div class="mobile-menu">
     <div class="mobile-menu-header">
-        <div class="logo">
-            <div class="logo-icon">
-                <i class="fas fa-leaf"></i>
-            </div>
-            <div class="logo-text">
-                <span class="green">GREEN</span>
-                <span class="planet">PLANET</span>
-                <span class="plan">PLAN</span>
-            </div>
-        </div>
+        <a href="{{route('home')}}" class="logo">
+            <img src="{{ asset('/Logo/Green Plant Plan Logo.png') }}" alt="Green Planet Plan Logo" class="logo-image">
+        </a>
         <button class="close-menu">
             <i class="fas fa-times"></i>
         </button>
@@ -107,17 +764,17 @@
 
     <div class="mobile-menu-content">
         <ul>
-            <li><a href="{{ route('home') }}">Home</a></li>
-            <li class="mobile-dropdown">
-                <a href="javascript:void(0)">About Us <i class="fas fa-chevron-down"></i></a>
+            <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="mobile-dropdown-toggle">About Us <i class="fas fa-chevron-down"></i></a>
                 <div class="mobile-submenu">
                     <a href="{{ route('ourStory') }}">Our Story</a>
                     <a href="{{ route('mission_vision') }}">Mission & Vision</a>
                     <a href="{{ route('ourTeam') }}">Our Team</a>
                 </div>
             </li>
-            <li class="mobile-dropdown">
-                <a href="{{ route('work') }}">Our Work <i class="fas fa-chevron-down"></i></a>
+            <li class="dropdown">
+                <a href="{{ route('work') }}" class="mobile-dropdown-toggle">Our Work <i class="fas fa-chevron-down"></i></a>
                 <div class="mobile-submenu">
                     <a href="{{ route('work') }}#projects">Projects</a>
                     <a href="{{ route('work') }}#campaigns">Campaigns</a>
@@ -130,300 +787,225 @@
     </div>
 
     <div class="mobile-menu-footer">
+        <div class="mobile-actions">
+            <a href="{{route('donate')}}" class="btn-mobile-donate">
+                <i class="fas fa-heart"></i> Donate Now
+            </a>
+            <a href="{{route('contact')}}" class="btn-mobile-contact">
+                <i class="fas fa-envelope"></i> Contact Us
+            </a>
+        </div>
+
         <div class="social-icons">
-            <a href="#"><i class="fab fa-facebook"></i></a>
-            <a href="#"><i class="fab fa-twitter"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61582051835955" class="social-icon facebook" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://x.com/GREENPLANPLANET?t=v46JABABAolYb726o_GxTw&s=08" class="social-icon twitter" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://www.instagram.com/green_planetplan?igsh=cW0zd3RucTZrb3c3&utm_source=qr" class="social-icon instagram" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/green-planet-plan-6a529a38a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="social-icon linkedin" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
         </div>
     </div>
 </div>
 
-@push('scripts')
 <script>
-    // Add JavaScript for smooth scrolling within the work page
-    document.addEventListener('DOMContentLoaded', function() {
-        // Handle work page anchor links
-        const workLinks = document.querySelectorAll('a[href*="#projects"], a[href*="#campaigns"], a[href*="#thematic-areas"], a[href*="#women-youth"]');
+    // Navigation JavaScript - Inline
+    (function() {
+        'use strict';
 
-        workLinks.forEach(link => {
-            link.addEventListener('click', function(e) {
-                // Check if we're already on the work page
-                if (window.location.pathname.includes('work')) {
-                    // We're on the work page, handle smooth scroll
-                    const targetId = this.getAttribute('href').split('#')[1];
-                    const targetElement = document.getElementById(targetId);
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu functionality
+            const mobileToggle = document.querySelector('.mobile-toggle');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            const closeMenu = document.querySelector('.close-menu');
+            const mobileDropdowns = document.querySelectorAll('.mobile-dropdown-toggle');
 
-                    if (targetElement) {
+            // Toggle mobile menu
+            if (mobileToggle && mobileMenu) {
+                mobileToggle.addEventListener('click', function() {
+                    mobileMenu.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                    this.classList.add('active');
+                });
+
+                closeMenu.addEventListener('click', function() {
+                    mobileMenu.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                    mobileToggle.classList.remove('active');
+                });
+
+                // Close mobile menu when clicking outside
+                document.addEventListener('click', function(event) {
+                    if (mobileMenu.classList.contains('active') &&
+                        !mobileMenu.contains(event.target) &&
+                        !mobileToggle.contains(event.target)) {
+                        mobileMenu.classList.remove('active');
+                        document.body.style.overflow = 'auto';
+                        mobileToggle.classList.remove('active');
+                    }
+                });
+            }
+
+            // Mobile dropdowns
+            if (mobileDropdowns.length > 0) {
+                mobileDropdowns.forEach(dropdown => {
+                    dropdown.addEventListener('click', function(e) {
                         e.preventDefault();
-                        window.scrollTo({
-                            top: targetElement.offsetTop - 100,
-                            behavior: 'smooth'
+                        e.stopPropagation();
+
+                        const parent = this.parentElement;
+                        const submenu = this.nextElementSibling;
+                        const icon = this.querySelector('i');
+
+                        // Close other dropdowns
+                        document.querySelectorAll('.dropdown').forEach(item => {
+                            if (item !== parent) {
+                                const otherSubmenu = item.querySelector('.mobile-submenu');
+                                const otherIcon = item.querySelector('.mobile-dropdown-toggle i');
+                                if (otherSubmenu) {
+                                    otherSubmenu.style.maxHeight = '0';
+                                }
+                                if (otherIcon) {
+                                    otherIcon.classList.remove('fa-chevron-up');
+                                    otherIcon.classList.add('fa-chevron-down');
+                                }
+                            }
                         });
 
-                        // Update navigation on work page if it exists
-                        if (document.querySelector('.work-nav')) {
-                            document.querySelectorAll('.nav-link').forEach(navLink => {
-                                navLink.classList.remove('active');
-                                if (navLink.getAttribute('href') === `#${targetId}`) {
-                                    navLink.classList.add('active');
+                        // Toggle current dropdown
+                        if (submenu) {
+                            if (submenu.style.maxHeight && submenu.style.maxHeight !== '0px') {
+                                submenu.style.maxHeight = '0';
+                                if (icon) {
+                                    icon.classList.remove('fa-chevron-up');
+                                    icon.classList.add('fa-chevron-down');
                                 }
-                            });
-                        }
-                    }
-                } else {
-                    // We're not on the work page, let the link navigate normally
-                    // The route will take us to the work page with the hash
-                    // The work page JavaScript will handle the scroll on load
-                }
-            });
-        });
-
-        // Close mega menu after clicking a link (for desktop)
-        const megaMenuLinks = document.querySelectorAll('.mega-menu a');
-        megaMenuLinks.forEach(link => {
-            link.addEventListener('click', function() {
-                const megaMenu = document.querySelector('.mega-menu');
-                if (megaMenu) {
-                    megaMenu.style.display = 'none';
-                }
-            });
-        });
-
-        // Mobile menu handling
-        const mobileToggle = document.querySelector('.mobile-toggle');
-        const mobileMenu = document.querySelector('.mobile-menu');
-        const closeMenu = document.querySelector('.close-menu');
-        const mobileDropdowns = document.querySelectorAll('.mobile-dropdown > a');
-
-        if (mobileToggle && mobileMenu) {
-            mobileToggle.addEventListener('click', function() {
-                mobileMenu.classList.add('active');
-                document.body.style.overflow = 'hidden';
-            });
-
-            closeMenu.addEventListener('click', function() {
-                mobileMenu.classList.remove('active');
-                document.body.style.overflow = 'auto';
-            });
-
-            // Handle mobile dropdowns
-            mobileDropdowns.forEach(dropdown => {
-                dropdown.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    const parent = this.parentElement;
-                    const submenu = parent.querySelector('.mobile-submenu');
-
-                    // Close other open dropdowns
-                    document.querySelectorAll('.mobile-dropdown').forEach(item => {
-                        if (item !== parent) {
-                            item.classList.remove('active');
+                            } else {
+                                submenu.style.maxHeight = submenu.scrollHeight + 'px';
+                                if (icon) {
+                                    icon.classList.remove('fa-chevron-down');
+                                    icon.classList.add('fa-chevron-up');
+                                }
+                            }
                         }
                     });
+                });
+            }
 
-                    // Toggle current dropdown
-                    parent.classList.toggle('active');
+            // Handle work page anchor links
+            const workLinks = document.querySelectorAll('a[href*="#projects"], a[href*="#campaigns"], a[href*="#thematic-areas"], a[href*="#women-youth"]');
 
-                    // Toggle submenu display
-                    if (submenu) {
-                        if (parent.classList.contains('active')) {
-                            submenu.style.maxHeight = submenu.scrollHeight + 'px';
-                            submenu.style.opacity = '1';
-                        } else {
-                            submenu.style.maxHeight = '0';
-                            submenu.style.opacity = '0';
+            workLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Check if we're already on the work page
+                    if (window.location.pathname.includes('work')) {
+                        const targetId = this.getAttribute('href').split('#')[1];
+                        const targetElement = document.getElementById(targetId);
+
+                        if (targetElement) {
+                            e.preventDefault();
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+
+                            // Close mobile menu if open
+                            if (mobileMenu && mobileMenu.classList.contains('active')) {
+                                mobileMenu.classList.remove('active');
+                                document.body.style.overflow = 'auto';
+                                if (mobileToggle) mobileToggle.classList.remove('active');
+                            }
+
+                            // Close mega menu if open
+                            const megaMenus = document.querySelectorAll('.mega-menu');
+                            megaMenus.forEach(menu => {
+                                menu.style.opacity = '0';
+                                menu.style.visibility = 'hidden';
+                            });
                         }
                     }
                 });
             });
-        }
-    });
 
-    // Handle hash in URL when landing on work page
-    window.addEventListener('load', function() {
-        if (window.location.hash && window.location.pathname.includes('work')) {
-            const targetId = window.location.hash.substring(1);
-            const targetElement = document.getElementById(targetId);
+            // Handle hash in URL when landing on work page
+            if (window.location.hash && window.location.pathname.includes('work')) {
+                const targetId = window.location.hash.substring(1);
+                const targetElement = document.getElementById(targetId);
 
-            if (targetElement) {
-                // Small delay to ensure page is fully loaded
-                setTimeout(() => {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 100,
-                        behavior: 'smooth'
-                    });
-
-                    // Update navigation on work page
-                    if (document.querySelector('.work-nav')) {
-                        document.querySelectorAll('.nav-link').forEach(navLink => {
-                            navLink.classList.remove('active');
-                            if (navLink.getAttribute('href') === `#${targetId}`) {
-                                navLink.classList.add('active');
-                            }
+                if (targetElement) {
+                    setTimeout(() => {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 100,
+                            behavior: 'smooth'
                         });
-                    }
-                }, 300);
+                    }, 300);
+                }
             }
-        }
-    });
+
+            // Close mega menu when clicking outside
+            document.addEventListener('click', function(event) {
+                const megaMenus = document.querySelectorAll('.mega-menu');
+                const megaDropdowns = document.querySelectorAll('.mega-dropdown');
+
+                let clickedInsideMega = false;
+                megaDropdowns.forEach(dropdown => {
+                    if (dropdown.contains(event.target)) {
+                        clickedInsideMega = true;
+                    }
+                });
+
+                if (!clickedInsideMega) {
+                    megaMenus.forEach(menu => {
+                        menu.style.opacity = '0';
+                        menu.style.visibility = 'hidden';
+                    });
+                }
+            });
+
+            // Navbar scroll effect
+            const navbar = document.querySelector('.navbar');
+
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+                    navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+                } else {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                    navbar.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
+                }
+            });
+
+            // Initialize scroll position
+            window.dispatchEvent(new Event('scroll'));
+
+            // Add active class to current page link
+            const currentPath = window.location.pathname;
+            const navLinks = document.querySelectorAll('.nav-links a');
+
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentPath ||
+                    (link.getAttribute('href') !== '/' && currentPath.includes(link.getAttribute('href').replace('/', '')))) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Handle window resize
+        window.addEventListener('resize', function() {
+            const mobileMenu = document.querySelector('.mobile-menu');
+            const mobileToggle = document.querySelector('.mobile-toggle');
+
+            // Close mobile menu on resize to desktop
+            if (window.innerWidth > 768 && mobileMenu && mobileMenu.classList.contains('active')) {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+                if (mobileToggle) mobileToggle.classList.remove('active');
+            }
+        });
+    })();
 </script>
-@endpush
-
-<style>
-    /* Update dropdown styles for better visibility */
-    .mega-menu {
-        display: none;
-        position: absolute;
-        left: 0;
-        right: 0;
-        background: white;
-        padding: 40px 0;
-        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-        z-index: 1000;
-        border-top: 3px solid #2E7D32;
-    }
-
-    .mega-dropdown:hover .mega-menu {
-        display: block;
-    }
-
-    .mega-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 40px;
-    }
-
-    .mega-column h4 {
-        color: #1B5E20;
-        font-size: 1.1rem;
-        margin-bottom: 15px;
-        padding-bottom: 10px;
-        border-bottom: 2px solid #E8F5E9;
-    }
-
-    .mega-column a {
-        display: block;
-        color: #424242;
-        text-decoration: none;
-        padding: 8px 0;
-        transition: all 0.3s ease;
-        border-left: 3px solid transparent;
-        padding-left: 10px;
-    }
-
-    .mega-column a:hover {
-        color: #2E7D32;
-        border-left-color: #2E7D32;
-        padding-left: 15px;
-        background: #F8F9FA;
-    }
-
-    .mega-column a:first-of-type {
-        color: #2E7D32;
-        font-weight: 600;
-        margin-bottom: 10px;
-        border-left-color: #4CAF50;
-    }
-
-    /* Mobile menu updates */
-    .mobile-menu {
-        position: fixed;
-        top: 0;
-        left: -100%;
-        width: 100%;
-        height: 100vh;
-        background: white;
-        z-index: 1100;
-        transition: left 0.3s ease;
-        overflow-y: auto;
-    }
-
-    .mobile-menu.active {
-        left: 0;
-    }
-
-    .mobile-menu-header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 20px;
-        background: #2E7D32;
-        color: white;
-    }
-
-    .mobile-menu-content {
-        padding: 20px;
-    }
-
-    .mobile-menu-content ul {
-        list-style: none;
-    }
-
-    .mobile-menu-content li {
-        margin-bottom: 10px;
-    }
-
-    .mobile-menu-content li a {
-        display: block;
-        padding: 15px;
-        color: #424242;
-        text-decoration: none;
-        border-bottom: 1px solid #eee;
-        font-weight: 600;
-    }
-
-    .mobile-submenu {
-        max-height: 0;
-        opacity: 0;
-        overflow: hidden;
-        transition: all 0.3s ease;
-        padding-left: 20px;
-    }
-
-    .mobile-dropdown.active .mobile-submenu {
-        max-height: 500px;
-        opacity: 1;
-    }
-
-    .mobile-submenu a {
-        font-size: 0.9rem;
-        font-weight: 400 !important;
-        padding-left: 30px !important;
-    }
-
-    .mobile-dropdown > a {
-        display: flex !important;
-        justify-content: space-between;
-        align-items: center;
-    }
-
-    .mobile-dropdown > a i {
-        transition: transform 0.3s ease;
-    }
-
-    .mobile-dropdown.active > a i {
-        transform: rotate(180deg);
-    }
-
-    .mobile-menu-footer {
-        padding: 20px;
-        text-align: center;
-        border-top: 1px solid #eee;
-    }
-
-    .social-icons {
-        display: flex;
-        justify-content: center;
-        gap: 20px;
-    }
-
-    .social-icons a {
-        color: #2E7D32;
-        font-size: 1.5rem;
-        transition: color 0.3s ease;
-    }
-
-    .social-icons a:hover {
-        color: #4CAF50;
-    }
-</style>

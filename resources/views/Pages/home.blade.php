@@ -11,7 +11,7 @@
             <ul class="glide__slides">
                 <!-- Slide 1: Did you know... -->
                 <li class="glide__slide">
-                    <div class="hero-slide slide-1" style="background-image: url('https://images.unsplash.com/photo-1645430785494-f1e8db86f743?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+                    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1645430785494-f1e8db86f743?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
                         <div class="slide-overlay"></div>
                         <div class="container">
                             <div class="hero-content">
@@ -33,7 +33,7 @@
 
                 <!-- Slide 2: More alarming facts -->
                 <li class="glide__slide">
-                    <div class="hero-slide slide-2" style="background-image: url('https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+                    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
                         <div class="slide-overlay"></div>
                         <div class="container">
                             <div class="hero-content">
@@ -55,7 +55,7 @@
 
                 <!-- Slide 3: Health impact -->
                 <li class="glide__slide">
-                    <div class="hero-slide slide-3" style="background-image: url('https://images.unsplash.com/photo-1559660037-faa2fc7fe0e3?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+                    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1559660037-faa2fc7fe0e3?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
                         <div class="slide-overlay"></div>
                         <div class="container">
                             <div class="hero-content">
@@ -77,7 +77,7 @@
 
                 <!-- Slide 4: Youth impact -->
                 <li class="glide__slide">
-                    <div class="hero-slide slide-4" style="background-image: url('/images/5Z7D2830.jpg');">
+                    <div class="hero-slide" style="background-image: url('/images/5Z7D2830.jpg');">
                         <div class="slide-overlay"></div>
                         <div class="container">
                             <div class="hero-content">
@@ -99,7 +99,7 @@
 
                 <!-- Slide 5: The solution -->
                 <li class="glide__slide">
-                    <div class="hero-slide slide-5" style="background-image: url('/images/IMG_5328.jpg');">
+                    <div class="hero-slide" style="background-image: url('/images/IMG_5328.jpg');">
                         <div class="slide-overlay"></div>
                         <div class="container">
                             <div class="hero-content">
@@ -805,7 +805,7 @@
                     <i class="fas fa-hand-holding-heart"></i>
                     <span>Support Our Mission</span>
                 </a>
-               
+
                 <a href="{{ route('contact') }}" class="btn btn-cta-outline">
                     <i class="fas fa-envelope"></i>
                     <span>Get In Touch</span>
@@ -926,7 +926,7 @@
 
     .hero-slide .container {
         position: relative;
-        z-index: 2;
+        z-index: 5;
         text-align: left;
         max-width: 600px;
         margin-left: 10%;
@@ -2240,6 +2240,9 @@
     }
 
     @media (max-width: 768px) {
+          .glide__slide {
+        min-height: 550px; /* Ensure enough height for content */
+    }
         .section-spacing {
             padding: 60px 0;
         }
@@ -2248,11 +2251,25 @@
             font-size: 2.2rem;
         }
 
-        .hero-slide .container {
-            margin-left: 5%;
-            padding: 20px;
-            max-width: 90%;
+         .hero-slide {
+            background-attachment: scroll; /* Fix for mobile background-attachment issue */
+            background-position: center center;
         }
+
+            .slide-overlay {
+        background: linear-gradient(180deg,
+            rgba(10, 26, 10, 0.5) 0%,
+            rgba(10, 26, 10, 0.75) 40%,
+            rgba(10, 26, 10, 0.9) 100%
+        );
+    }
+
+
+    .hero-slide .container {
+        margin-left: 5%;
+        padding: 20px;
+        max-width: 90%;
+    }
 
         .work-tabs {
             flex-direction: column;
@@ -2332,14 +2349,22 @@
             justify-content: center;
         }
 
-        .hero-title {
-            font-size: 1.8rem;
-        }
+         .hero-title {
+        font-size: 1.6rem;
+    }
 
-        .hero-subtitle {
-            font-size: 1rem;
-        }
+    .hero-subtitle {
+        font-size: 0.9rem;
+    }
 
+     .hero-badge {
+        font-size: 0.8rem;
+        padding: 10px 20px;
+    }
+
+        .glide__slide {
+        min-height: 600px; /* More height for smaller screens */
+    }
         .glide__arrow {
             width: 36px;
             height: 36px;
@@ -2430,6 +2455,13 @@
         min-width: 150px;
         justify-content: center;
         border: 2px solid #E8F5E9;
+    }
+       .slide-overlay {
+        background: linear-gradient(180deg,
+            rgba(10, 26, 10, 0.4) 0%,
+            rgba(10, 26, 10, 0.7) 30%,
+            rgba(10, 26, 10, 0.95) 100%
+        );
     }
 
     .work-tab:hover {
