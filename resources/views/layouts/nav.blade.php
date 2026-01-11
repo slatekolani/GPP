@@ -17,12 +17,11 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding: 15px 0;
+        padding: 10px 20px;
         max-width: 1200px;
         margin: 0 auto;
         width: 100%;
         overflow: hidden;
-        padding: 0 20px;
     }
 
     .logo {
@@ -35,9 +34,9 @@
     }
 
     .logo-image {
-        height: 60px;
+        height: 80px;
         width: auto;
-        max-width: 120px;
+        max-width: 160px;
         object-fit: contain;
         transition: transform 0.3s ease;
     }
@@ -577,22 +576,22 @@
         }
 
         .nav-container {
-            padding: 12px 0;
+            padding: 12px 20px;
             max-width: 100%;
         }
 
         .logo-image {
-            height: 100px;
+            height: 70px;
         }
     }
 
     @media (max-width: 480px) {
         .nav-container {
-            padding: 0 15px;
+            padding: 12px 15px;
         }
 
         .logo-image {
-            height: 100px;
+            height: 65px;
         }
 
         .mobile-menu-content a {
@@ -619,7 +618,7 @@
 
     @media (max-width: 360px) {
         .logo-image {
-            height: 100px;
+            height: 60px;
         }
 
         .mobile-toggle {
@@ -661,7 +660,6 @@
             <!-- Logo -->
             <a href="{{route('home')}}" class="logo">
                 <img src="{{ asset('/Logo/Green Plant Plan Logo.png') }}" alt="Green Planet Plan Logo" class="logo-image">
-
             </a>
 
             <!-- Desktop Navigation -->
@@ -670,7 +668,7 @@
                     <li><a href="{{route('home')}}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Home</a></li>
 
                     <li class="dropdown mega-dropdown">
-                        <a href="#">
+                        <a href="javascript:void(0)">
                             About Us <i class="fas fa-chevron-down"></i>
                         </a>
                         <div class="mega-menu">
@@ -696,31 +694,31 @@
                                 <div class="mega-grid">
                                     <div class="mega-column">
                                         <h4><i class="fas fa-project-diagram"></i>Our Projects</h4>
-                                        <a href="{{ route('work') }}#projects"><i class="fas fa-list"></i>All Projects</a>
-                                        <a href="{{ route('work') }}#projects"><i class="fas fa-mountain"></i>Kilimanjaro Forest Renaissance</a>
-                                        <a href="{{ route('work') }}#projects"><i class="fas fa-shield-alt"></i>Lead-Free Futures</a>
-                                        <a href="{{ route('work') }}#projects"><i class="fas fa-fire"></i>Clean Cooking Initiative</a>
-                                        <a href="{{ route('work') }}#projects"><i class="fas fa-water"></i>Rivers of Renewal</a>
-                                        <a href="{{ route('work') }}#projects"><i class="fas fa-sun"></i>Solar Horizons</a>
-                                        <a href="{{ route('work') }}#projects"><i class="fas fa-fish"></i>Blue Horizons Initiative</a>
+                                        <a href="{{ route('work') }}#projects" class="work-anchor-link" data-section="projects"><i class="fas fa-list"></i>All Projects</a>
+                                        <a href="{{ route('work') }}#projects" class="work-anchor-link" data-section="projects"><i class="fas fa-mountain"></i>Kilimanjaro Forest Renaissance</a>
+                                        <a href="{{ route('work') }}#projects" class="work-anchor-link" data-section="projects"><i class="fas fa-shield-alt"></i>Lead-Free Futures</a>
+                                        <a href="{{ route('work') }}#projects" class="work-anchor-link" data-section="projects"><i class="fas fa-fire"></i>Clean Cooking Initiative</a>
+                                        <a href="{{ route('work') }}#projects" class="work-anchor-link" data-section="projects"><i class="fas fa-water"></i>Rivers of Renewal</a>
+                                        <a href="{{ route('work') }}#projects" class="work-anchor-link" data-section="projects"><i class="fas fa-sun"></i>Solar Horizons</a>
+                                        <a href="{{ route('work') }}#projects" class="work-anchor-link" data-section="projects"><i class="fas fa-fish"></i>Blue Horizons Initiative</a>
                                     </div>
                                     <div class="mega-column">
                                         <h4><i class="fas fa-bullhorn"></i>Campaigns</h4>
-                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-list"></i>All Campaigns</a>
-                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-hashtag"></i>#GreenKiliChallenge</a>
-                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-home"></i>Lead-Free Homes</a>
-                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-utensils"></i>Clean Cooking Revolution</a>
-                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-user-graduate"></i>Youth Climate Vanguard</a>
-                                        <a href="{{ route('work') }}#campaigns"><i class="fas fa-school"></i>EcoSchools Network</a>
+                                        <a href="{{ route('work') }}#campaigns" class="work-anchor-link" data-section="campaigns"><i class="fas fa-list"></i>All Campaigns</a>
+                                        <a href="{{ route('work') }}#campaigns" class="work-anchor-link" data-section="campaigns"><i class="fas fa-hashtag"></i>#GreenKiliChallenge</a>
+                                        <a href="{{ route('work') }}#campaigns" class="work-anchor-link" data-section="campaigns"><i class="fas fa-home"></i>Lead-Free Homes</a>
+                                        <a href="{{ route('work') }}#campaigns" class="work-anchor-link" data-section="campaigns"><i class="fas fa-utensils"></i>Clean Cooking Revolution</a>
+                                        <a href="{{ route('work') }}#campaigns" class="work-anchor-link" data-section="campaigns"><i class="fas fa-user-graduate"></i>Youth Climate Vanguard</a>
+                                        <a href="{{ route('work') }}#campaigns" class="work-anchor-link" data-section="campaigns"><i class="fas fa-school"></i>EcoSchools Network</a>
                                     </div>
                                     <div class="mega-column">
                                         <h4><i class="fas fa-sitemap"></i>Thematic Areas</h4>
-                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-list"></i>All Thematic Areas</a>
-                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-cloud-sun"></i>Climate Resilience</a>
-                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-tree"></i>Ecosystem Restoration</a>
-                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-solar-panel"></i>Renewable Energy</a>
-                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-heartbeat"></i>Environmental Health</a>
-                                        <a href="{{ route('work') }}#thematic-areas"><i class="fas fa-hands-helping"></i>Youth & Women Engagement</a>
+                                        <a href="{{ route('work') }}#thematic-areas" class="work-anchor-link" data-section="thematic-areas"><i class="fas fa-list"></i>All Thematic Areas</a>
+                                        <a href="{{ route('work') }}#thematic-areas" class="work-anchor-link" data-section="thematic-areas"><i class="fas fa-cloud-sun"></i>Climate Resilience</a>
+                                        <a href="{{ route('work') }}#thematic-areas" class="work-anchor-link" data-section="thematic-areas"><i class="fas fa-tree"></i>Ecosystem Restoration</a>
+                                        <a href="{{ route('work') }}#thematic-areas" class="work-anchor-link" data-section="thematic-areas"><i class="fas fa-solar-panel"></i>Renewable Energy</a>
+                                        <a href="{{ route('work') }}#thematic-areas" class="work-anchor-link" data-section="thematic-areas"><i class="fas fa-heartbeat"></i>Environmental Health</a>
+                                        <a href="{{ route('work') }}#thematic-areas" class="work-anchor-link" data-section="thematic-areas"><i class="fas fa-hands-helping"></i>Youth & Women Engagement</a>
                                     </div>
                                 </div>
                             </div>
@@ -728,11 +726,12 @@
                     </li>
 
                     <li><a href="{{ route('opportunities') }}" class="{{ request()->routeIs('opportunities') ? 'active' : '' }}">Opportunities</a></li>
+                    <li><a href="{{ route('gallery') }}" class="{{ request()->routeIs('gallery') ? 'active' : '' }}">Gallery</a></li>
                 </ul>
             </div>
 
             <!-- Mobile Menu Toggle -->
-            <button class="mobile-toggle">
+            <button class="mobile-toggle" aria-label="Toggle mobile menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -757,7 +756,7 @@
         <a href="{{route('home')}}" class="logo">
             <img src="{{ asset('/Logo/Green Plant Plan Logo.png') }}" alt="Green Planet Plan Logo" class="logo-image">
         </a>
-        <button class="close-menu">
+        <button class="close-menu" aria-label="Close mobile menu">
             <i class="fas fa-times"></i>
         </button>
     </div>
@@ -774,15 +773,16 @@
                 </div>
             </li>
             <li class="dropdown">
-                <a href="{{ route('work') }}" class="mobile-dropdown-toggle">Our Work <i class="fas fa-chevron-down"></i></a>
+                <a href="javascript:void(0)" class="mobile-dropdown-toggle">Our Work <i class="fas fa-chevron-down"></i></a>
                 <div class="mobile-submenu">
-                    <a href="{{ route('work') }}#projects">Projects</a>
-                    <a href="{{ route('work') }}#campaigns">Campaigns</a>
-                    <a href="{{ route('work') }}#thematic-areas">Thematic Areas</a>
-                    <a href="{{ route('work') }}#women-youth">Women & Youth</a>
+                    <a href="{{ route('work') }}#projects" class="work-anchor-link mobile-work-link" data-section="projects">Projects</a>
+                    <a href="{{ route('work') }}#campaigns" class="work-anchor-link mobile-work-link" data-section="campaigns">Campaigns</a>
+                    <a href="{{ route('work') }}#thematic-areas" class="work-anchor-link mobile-work-link" data-section="thematic-areas">Thematic Areas</a>
+                    <a href="{{ route('work') }}#women-youth" class="work-anchor-link mobile-work-link" data-section="women-youth">Women & Youth</a>
                 </div>
             </li>
-            <li><a href="{{ route('opportunities') }}">Opportunities</a></li>
+            <li><a href="{{ route('opportunities') }}" class="{{ request()->routeIs('opportunities') ? 'active' : '' }}">Opportunities</a></li>
+            <li><a href="{{ route('gallery') }}" class="{{ request()->routeIs('gallery') ? 'active' : '' }}">Gallery</a></li>
         </ul>
     </div>
 
@@ -797,16 +797,16 @@
         </div>
 
         <div class="social-icons">
-            <a href="https://www.facebook.com/profile.php?id=61582051835955" class="social-icon facebook" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.facebook.com/profile.php?id=61582051835955" class="social-icon facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                 <i class="fab fa-facebook-f"></i>
             </a>
-            <a href="https://x.com/GREENPLANPLANET?t=v46JABABAolYb726o_GxTw&s=08" class="social-icon twitter" target="_blank" rel="noopener noreferrer">
+            <a href="https://x.com/GREENPLANPLANET?t=v46JABABAolYb726o_GxTw&s=08" class="social-icon twitter" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                 <i class="fab fa-twitter"></i>
             </a>
-            <a href="https://www.instagram.com/green_planetplan?igsh=cW0zd3RucTZrb3c3&utm_source=qr" class="social-icon instagram" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.instagram.com/green_planetplan?igsh=cW0zd3RucTZrb3c3&utm_source=qr" class="social-icon instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                 <i class="fab fa-instagram"></i>
             </a>
-            <a href="https://www.linkedin.com/in/green-planet-plan-6a529a38a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="social-icon linkedin" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/green-planet-plan-6a529a38a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="social-icon linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <i class="fab fa-linkedin-in"></i>
             </a>
         </div>
@@ -814,44 +814,56 @@
 </div>
 
 <script>
-    // Navigation JavaScript - Inline
+    // Navigation JavaScript - Completely Rebuilt
     (function() {
         'use strict';
 
+        // Wait for DOM to be fully loaded
         document.addEventListener('DOMContentLoaded', function() {
-            // Mobile menu functionality
+
+            // ========== MOBILE MENU FUNCTIONALITY ==========
             const mobileToggle = document.querySelector('.mobile-toggle');
             const mobileMenu = document.querySelector('.mobile-menu');
             const closeMenu = document.querySelector('.close-menu');
             const mobileDropdowns = document.querySelectorAll('.mobile-dropdown-toggle');
 
-            // Toggle mobile menu
+            // Open mobile menu
             if (mobileToggle && mobileMenu) {
-                mobileToggle.addEventListener('click', function() {
+                mobileToggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
                     mobileMenu.classList.add('active');
                     document.body.style.overflow = 'hidden';
                     this.classList.add('active');
                 });
 
-                closeMenu.addEventListener('click', function() {
-                    mobileMenu.classList.remove('active');
-                    document.body.style.overflow = 'auto';
-                    mobileToggle.classList.remove('active');
-                });
+                // Close mobile menu
+                if (closeMenu) {
+                    closeMenu.addEventListener('click', function() {
+                        closeMobileMenu();
+                    });
+                }
 
-                // Close mobile menu when clicking outside
+                // Close menu when clicking outside
                 document.addEventListener('click', function(event) {
                     if (mobileMenu.classList.contains('active') &&
                         !mobileMenu.contains(event.target) &&
                         !mobileToggle.contains(event.target)) {
-                        mobileMenu.classList.remove('active');
-                        document.body.style.overflow = 'auto';
-                        mobileToggle.classList.remove('active');
+                        closeMobileMenu();
                     }
                 });
             }
 
-            // Mobile dropdowns
+            function closeMobileMenu() {
+                if (mobileMenu) {
+                    mobileMenu.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+                if (mobileToggle) {
+                    mobileToggle.classList.remove('active');
+                }
+            }
+
+            // ========== MOBILE DROPDOWN FUNCTIONALITY ==========
             if (mobileDropdowns.length > 0) {
                 mobileDropdowns.forEach(dropdown => {
                     dropdown.addEventListener('click', function(e) {
@@ -859,34 +871,33 @@
                         e.stopPropagation();
 
                         const parent = this.parentElement;
-                        const submenu = this.nextElementSibling;
+                        const submenu = parent.querySelector('.mobile-submenu');
                         const icon = this.querySelector('i');
+                        const isOpen = submenu && submenu.classList.contains('active');
 
-                        // Close other dropdowns
-                        document.querySelectorAll('.dropdown').forEach(item => {
-                            if (item !== parent) {
-                                const otherSubmenu = item.querySelector('.mobile-submenu');
-                                const otherIcon = item.querySelector('.mobile-dropdown-toggle i');
-                                if (otherSubmenu) {
-                                    otherSubmenu.style.maxHeight = '0';
-                                }
-                                if (otherIcon) {
-                                    otherIcon.classList.remove('fa-chevron-up');
-                                    otherIcon.classList.add('fa-chevron-down');
-                                }
+                        // Close all other dropdowns
+                        document.querySelectorAll('.mobile-submenu').forEach(sub => {
+                            if (sub !== submenu) {
+                                sub.classList.remove('active');
+                            }
+                        });
+                        document.querySelectorAll('.mobile-dropdown-toggle i').forEach(i => {
+                            if (i !== icon) {
+                                i.classList.remove('fa-chevron-up');
+                                i.classList.add('fa-chevron-down');
                             }
                         });
 
                         // Toggle current dropdown
                         if (submenu) {
-                            if (submenu.style.maxHeight && submenu.style.maxHeight !== '0px') {
-                                submenu.style.maxHeight = '0';
+                            if (isOpen) {
+                                submenu.classList.remove('active');
                                 if (icon) {
                                     icon.classList.remove('fa-chevron-up');
                                     icon.classList.add('fa-chevron-down');
                                 }
                             } else {
-                                submenu.style.maxHeight = submenu.scrollHeight + 'px';
+                                submenu.classList.add('active');
                                 if (icon) {
                                     icon.classList.remove('fa-chevron-down');
                                     icon.classList.add('fa-chevron-up');
@@ -897,57 +908,100 @@
                 });
             }
 
-            // Handle work page anchor links
-            const workLinks = document.querySelectorAll('a[href*="#projects"], a[href*="#campaigns"], a[href*="#thematic-areas"], a[href*="#women-youth"]');
+            // ========== WORK PAGE ANCHOR LINK HANDLING ==========
+            const workAnchorLinks = document.querySelectorAll('.work-anchor-link');
 
-            workLinks.forEach(link => {
+            workAnchorLinks.forEach(link => {
                 link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    const sectionId = this.getAttribute('data-section');
+
                     // Check if we're already on the work page
-                    if (window.location.pathname.includes('work')) {
-                        const targetId = this.getAttribute('href').split('#')[1];
-                        const targetElement = document.getElementById(targetId);
+                    const isOnWorkPage = window.location.pathname.includes('/work') ||
+                                       window.location.pathname.includes('/GPP/work');
+
+                    if (isOnWorkPage && sectionId) {
+                        // We're on work page - do smooth scroll
+                        e.preventDefault();
+                        const targetElement = document.getElementById(sectionId);
 
                         if (targetElement) {
-                            e.preventDefault();
-                            window.scrollTo({
-                                top: targetElement.offsetTop - 100,
-                                behavior: 'smooth'
-                            });
-
                             // Close mobile menu if open
-                            if (mobileMenu && mobileMenu.classList.contains('active')) {
-                                mobileMenu.classList.remove('active');
-                                document.body.style.overflow = 'auto';
-                                if (mobileToggle) mobileToggle.classList.remove('active');
-                            }
+                            closeMobileMenu();
 
-                            // Close mega menu if open
+                            // Close mega menu
                             const megaMenus = document.querySelectorAll('.mega-menu');
                             megaMenus.forEach(menu => {
                                 menu.style.opacity = '0';
                                 menu.style.visibility = 'hidden';
                             });
+
+                            // Smooth scroll with offset for navbar
+                            setTimeout(() => {
+                                const navbarHeight = document.querySelector('.navbar')?.offsetHeight || 70;
+                                const workNavHeight = document.querySelector('.work-nav-section')?.offsetHeight || 0;
+                                const totalOffset = navbarHeight + workNavHeight + 20;
+
+                                const targetPosition = targetElement.offsetTop - totalOffset;
+
+                                window.scrollTo({
+                                    top: targetPosition,
+                                    behavior: 'smooth'
+                                });
+                            }, 100);
                         }
+                    } else {
+                        // Not on work page - let it navigate normally
+                        // The hash will be handled when the page loads
+                        closeMobileMenu();
                     }
                 });
             });
 
-            // Handle hash in URL when landing on work page
-            if (window.location.hash && window.location.pathname.includes('work')) {
-                const targetId = window.location.hash.substring(1);
-                const targetElement = document.getElementById(targetId);
+            // ========== HANDLE HASH ON PAGE LOAD ==========
+            function handleHashOnLoad() {
+                if (window.location.hash) {
+                    const hash = window.location.hash.substring(1);
+                    const targetElement = document.getElementById(hash);
 
-                if (targetElement) {
-                    setTimeout(() => {
-                        window.scrollTo({
-                            top: targetElement.offsetTop - 100,
-                            behavior: 'smooth'
-                        });
-                    }, 300);
+                    if (targetElement) {
+                        // Wait for page to fully load and render
+                        setTimeout(() => {
+                            const navbarHeight = document.querySelector('.navbar')?.offsetHeight || 70;
+                            const workNavHeight = document.querySelector('.work-nav-section')?.offsetHeight || 0;
+                            const totalOffset = navbarHeight + workNavHeight + 20;
+
+                            const targetPosition = targetElement.offsetTop - totalOffset;
+
+                            window.scrollTo({
+                                top: targetPosition,
+                                behavior: 'smooth'
+                            });
+                        }, 500);
+                    }
                 }
             }
 
-            // Close mega menu when clicking outside
+            // Run hash handler on load
+            handleHashOnLoad();
+
+            // ========== NAVBAR SCROLL EFFECT ==========
+            const navbar = document.querySelector('.navbar');
+
+            function updateNavbarOnScroll() {
+                if (window.scrollY > 50) {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+                    navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.15)';
+                } else {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                    navbar.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
+                }
+            }
+
+            window.addEventListener('scroll', updateNavbarOnScroll);
+            updateNavbarOnScroll(); // Initialize
+
+            // ========== CLOSE MEGA MENU ON CLICK OUTSIDE ==========
             document.addEventListener('click', function(event) {
                 const megaMenus = document.querySelectorAll('.mega-menu');
                 const megaDropdowns = document.querySelectorAll('.mega-dropdown');
@@ -967,45 +1021,26 @@
                 }
             });
 
-            // Navbar scroll effect
-            const navbar = document.querySelector('.navbar');
-
-            window.addEventListener('scroll', function() {
-                if (window.scrollY > 100) {
-                    navbar.style.background = 'rgba(255, 255, 255, 0.98)';
-                    navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
-                } else {
-                    navbar.style.background = 'rgba(255, 255, 255, 0.95)';
-                    navbar.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
-                }
+            // ========== HANDLE WINDOW RESIZE ==========
+            let resizeTimer;
+            window.addEventListener('resize', function() {
+                clearTimeout(resizeTimer);
+                resizeTimer = setTimeout(function() {
+                    // Close mobile menu on resize to desktop
+                    if (window.innerWidth > 768 && mobileMenu && mobileMenu.classList.contains('active')) {
+                        closeMobileMenu();
+                    }
+                }, 250);
             });
 
-            // Initialize scroll position
-            window.dispatchEvent(new Event('scroll'));
-
-            // Add active class to current page link
-            const currentPath = window.location.pathname;
-            const navLinks = document.querySelectorAll('.nav-links a');
-
-            navLinks.forEach(link => {
-                if (link.getAttribute('href') === currentPath ||
-                    (link.getAttribute('href') !== '/' && currentPath.includes(link.getAttribute('href').replace('/', '')))) {
-                    link.classList.add('active');
-                }
-            });
-        });
-
-        // Handle window resize
-        window.addEventListener('resize', function() {
-            const mobileMenu = document.querySelector('.mobile-menu');
-            const mobileToggle = document.querySelector('.mobile-toggle');
-
-            // Close mobile menu on resize to desktop
-            if (window.innerWidth > 768 && mobileMenu && mobileMenu.classList.contains('active')) {
-                mobileMenu.classList.remove('active');
-                document.body.style.overflow = 'auto';
-                if (mobileToggle) mobileToggle.classList.remove('active');
+            // ========== PREVENT BODY SCROLL WHEN MOBILE MENU IS OPEN ==========
+            if (mobileMenu) {
+                mobileMenu.addEventListener('touchmove', function(e) {
+                    e.stopPropagation();
+                }, { passive: false });
             }
+
         });
+
     })();
 </script>

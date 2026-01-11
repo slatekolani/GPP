@@ -217,63 +217,6 @@
     </div>
 </section>
 
-<!-- Impact Stats Section -->
-<section class="stats-section section-spacing">
-    <div class="container">
-        <div class="section-header" data-aos="fade-up">
-            <span class="section-label">Our Impact</span>
-            <h2 class="section-title">Transforming Tanzania's Future</h2>
-            <p class="section-description">Numbers that tell our story of change and progress</p>
-        </div>
-
-        <div class="stats-grid">
-            <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="stat-icon">
-                    <i class="fas fa-tree"></i>
-                </div>
-                <div class="stat-content">
-                    <div class="stat-number counter" data-target="500000" data-duration="2000">0</div>
-                    <div class="stat-label">Trees Planted</div>
-                    <div class="stat-desc">Restoring Tanzania's forest cover</div>
-                </div>
-            </div>
-
-            <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
-                <div class="stat-icon">
-                    <i class="fas fa-home"></i>
-                </div>
-                <div class="stat-content">
-                    <div class="stat-number counter" data-target="50000" data-duration="2000">0</div>
-                    <div class="stat-label">Households Served</div>
-                    <div class="stat-desc">With clean energy solutions</div>
-                </div>
-            </div>
-
-            <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
-                <div class="stat-icon">
-                    <i class="fas fa-users"></i>
-                </div>
-                <div class="stat-content">
-                    <div class="stat-number counter" data-target="10000" data-duration="2000">0</div>
-                    <div class="stat-label">Farmers Trained</div>
-                    <div class="stat-desc">In climate-smart agriculture</div>
-                </div>
-            </div>
-
-            <div class="stat-card" data-aos="fade-up" data-aos-delay="400">
-                <div class="stat-icon">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
-                <div class="stat-content">
-                    <div class="stat-number counter" data-target="200" data-duration="1500">0</div>
-                    <div class="stat-label">Climate Clubs</div>
-                    <div class="stat-desc">In schools and universities</div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- Strategic Frameworks Section -->
 <section class="frameworks-section section-spacing">
     <div class="container">
@@ -316,74 +259,6 @@
     </div>
 </section>
 
-<!-- Urgency Section with Cards -->
-<section class="urgency-section section-spacing">
-    <div class="container">
-        <div class="section-header" data-aos="fade-up">
-            <span class="section-label">The Challenge</span>
-            <h2 class="section-title">Tanzania at a Critical Crossroads</h2>
-            <p class="section-description">Rising temperatures, droughts, floods, and land degradation threaten our future. The time to act is now.</p>
-        </div>
-        <div class="urgency-grid">
-            <div class="urgency-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="urgency-card-header">
-                    <div class="urgency-icon">
-                        <i class="fas fa-tree"></i>
-                    </div>
-                    <h3>Forest Crisis</h3>
-                </div>
-                <div class="urgency-content">
-                    <div class="urgency-stat counter" data-target="400000" data-duration="2000">0</div>
-                    <p class="urgency-label">Hectares lost annually</p>
-                    <p class="urgency-detail">38% of forest cover destroyed, one of Africa's highest deforestation rates</p>
-                </div>
-            </div>
-            <div class="urgency-card" data-aos="fade-up" data-aos-delay="200">
-                <div class="urgency-card-header">
-                    <div class="urgency-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Economic Impact</h3>
-                </div>
-                <div class="urgency-content">
-                    <div class="urgency-stat counter" data-target="4" data-duration="1500">0</div>
-                    <p class="urgency-label">GDP reduction by 2050</p>
-                    <p class="urgency-detail">Could push 2.6 million Tanzanians into poverty without action</p>
-                </div>
-            </div>
-            <div class="urgency-card" data-aos="fade-up" data-aos-delay="300">
-                <div class="urgency-card-header">
-                    <div class="urgency-icon">
-                        <i class="fas fa-heartbeat"></i>
-                    </div>
-                    <h3>Health Crisis</h3>
-                </div>
-                <div class="urgency-content">
-                    <div class="urgency-stat counter" data-target="92" data-duration="1500">0</div>
-                    <p class="urgency-label">Use biomass fuels</p>
-                    <p class="urgency-detail">Driving respiratory illness, waterborne diseases, and heat stress</p>
-                </div>
-            </div>
-            <div class="urgency-card" data-aos="fade-up" data-aos-delay="400">
-                <div class="urgency-card-header">
-                    <div class="urgency-icon">
-                        <i class="fas fa-temperature-high"></i>
-                    </div>
-                    <h3>Climate Change</h3>
-                </div>
-                <div class="urgency-content">
-                    <div class="urgency-stat counter" data-target="1.2">0</div>
-                    <p class="urgency-label">Temperature rise</p>
-                    <p class="urgency-detail">Intensifying droughts, floods, and threatening food security</p>
-                </div>
-            </div>
-        </div>
-        <div class="urgency-quote" data-aos="fade-up" data-aos-delay="500">
-            <i class="fas fa-quote-left"></i>
-            <p>"Sustainability is no longer a choice — it is <strong>essential for economic stability, social wellbeing, and long-term national security</strong>."</p>
-        </div>
-    </div>
-</section>
 
 <!-- Our Work Areas with Interactive Tabs -->
 <section class="work-areas-section section-spacing">
@@ -435,16 +310,7 @@
                             <li><i class="fas fa-check"></i> Water security and watershed protection</li>
                             <li><i class="fas fa-check"></i> Local climate adaptation planning</li>
                         </ul>
-                        <div class="work-impact">
-                            <div class="impact-item">
-                                <strong class="counter" data-target="10000" data-duration="2000">0</strong>
-                                <span>Farmers trained</span>
-                            </div>
-                            <div class="impact-item">
-                                <strong class="counter" data-target="50" data-duration="1500">0</strong>
-                                <span>Communities protected</span>
-                            </div>
-                        </div>
+
                     </div>
                     <div class="work-image">
                         <img src="{{asset('/images/Planting tree.jpg')}}" alt="Climate Resilience">
@@ -465,16 +331,7 @@
                             <li><i class="fas fa-check"></i> Combating illegal logging</li>
                             <li><i class="fas fa-check"></i> Biodiversity conservation</li>
                         </ul>
-                        <div class="work-impact">
-                            <div class="impact-item">
-                                <strong class="counter" data-target="500000" data-duration="2000">0</strong>
-                                <span>Trees planted</span>
-                            </div>
-                            <div class="impact-item">
-                                <strong class="counter" data-target="1000" data-duration="1500">0</strong>
-                                <span>Hectares restored</span>
-                            </div>
-                        </div>
+
                     </div>
                     <div class="work-image">
                         <img src="{{asset('/images/Planting Trees 2.jpeg')}}" alt="Forest Restoration">
@@ -495,16 +352,7 @@
                             <li><i class="fas fa-check"></i> Biogas and productive-use energy</li>
                             <li><i class="fas fa-check"></i> Policy advocacy and capacity building</li>
                         </ul>
-                        <div class="work-impact">
-                            <div class="impact-item">
-                                <strong class="counter" data-target="50000" data-duration="2000">0</strong>
-                                <span>Households served</span>
-                            </div>
-                            <div class="impact-item">
-                                <strong class="counter" data-target="15000" data-duration="2000">0</strong>
-                                <span>Tonnes CO₂ reduced</span>
-                            </div>
-                        </div>
+
                     </div>
                     <div class="work-image">
                         <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800" alt="Solar Energy">
@@ -525,16 +373,7 @@
                             <li><i class="fas fa-check"></i> Youth leadership workshops</li>
                             <li><i class="fas fa-check"></i> Citizen science initiatives</li>
                         </ul>
-                        <div class="work-impact">
-                            <div class="impact-item">
-                                <strong class="counter" data-target="5000" data-duration="2000">0</strong>
-                                <span>Youth engaged</span>
-                            </div>
-                            <div class="impact-item">
-                                <strong class="counter" data-target="200" data-duration="1500">0</strong>
-                                <span>Climate clubs</span>
-                            </div>
-                        </div>
+
                     </div>
                     <div class="work-image">
                         <img src="{{asset('/images/5Z7D2651.jpg')}}" alt="Education">
@@ -555,16 +394,7 @@
                             <li><i class="fas fa-check"></i> Mentorship and career guidance</li>
                             <li><i class="fas fa-check"></i> 500+ enterprises supported</li>
                         </ul>
-                        <div class="work-impact">
-                            <div class="impact-item">
-                                <strong class="counter" data-target="50" data-duration="1500">0</strong>
-                                <span>Green businesses</span>
-                            </div>
-                            <div class="impact-item">
-                                <strong class="counter" data-target="300" data-duration="1500">0</strong>
-                                <span>Green jobs created</span>
-                            </div>
-                        </div>
+
                     </div>
                     <div class="work-image">
                         <img src="{{asset('/images/5Z7D2830.jpg')}}" alt="Youth Leadership">
@@ -585,16 +415,7 @@
                             <li><i class="fas fa-check"></i> Combating heat-related illnesses</li>
                             <li><i class="fas fa-check"></i> Preventing zoonotic disease risks</li>
                         </ul>
-                        <div class="work-impact">
-                            <div class="impact-item">
-                                <strong class="counter" data-target="40" data-duration="1500">0</strong>
-                                <span>Illness reduction</span>
-                            </div>
-                            <div class="impact-item">
-                                <strong class="counter" data-target="10000" data-duration="2000">0</strong>
-                                <span>Households reached</span>
-                            </div>
-                        </div>
+
                     </div>
                     <div class="work-image">
                         <img src="https://images.unsplash.com/photo-1559660037-faa2fc7fe0e3?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Health">
@@ -619,49 +440,49 @@
                 <div class="zone-icon"><i class="fas fa-mountain"></i></div>
                 <h4>Northern Zone</h4>
                 <p class="zone-regions">Arusha, Kilimanjaro, Manyara, Tanga</p>
-                <div class="zone-badge">15 Projects</div>
+                {{-- <div class="zone-badge">15 Projects</div> --}}
             </div>
             <div class="zone-card" data-aos="zoom-in" data-aos-delay="150">
                 <div class="zone-icon"><i class="fas fa-landmark"></i></div>
                 <h4>Central Zone</h4>
                 <p class="zone-regions">Dodoma, Singida, Tabora</p>
-                <div class="zone-badge">8 Projects</div>
+                {{-- <div class="zone-badge">8 Projects</div> --}}
             </div>
             <div class="zone-card" data-aos="zoom-in" data-aos-delay="200">
                 <div class="zone-icon"><i class="fas fa-map"></i></div>
                 <h4>Western Zone</h4>
                 <p class="zone-regions">Kigoma, Katavi, Rukwa</p>
-                <div class="zone-badge">12 Projects</div>
+                {{-- <div class="zone-badge">12 Projects</div> --}}
             </div>
             <div class="zone-card" data-aos="zoom-in" data-aos-delay="250">
                 <div class="zone-icon"><i class="fas fa-water"></i></div>
                 <h4>Lake Zone</h4>
                 <p class="zone-regions">Mwanza, Geita, Simiyu, Mara, Kagera</p>
-                <div class="zone-badge">18 Projects</div>
+                {{-- <div class="zone-badge">18 Projects</div> --}}
             </div>
             <div class="zone-card" data-aos="zoom-in" data-aos-delay="300">
                 <div class="zone-icon"><i class="fas fa-seedling"></i></div>
                 <h4>Southern Highlands</h4>
                 <p class="zone-regions">Mbeya, Songwe, Njombe, Iringa, Ruvuma</p>
-                <div class="zone-badge">14 Projects</div>
+                {{-- <div class="zone-badge">14 Projects</div> --}}
             </div>
             <div class="zone-card" data-aos="zoom-in" data-aos-delay="350">
                 <div class="zone-icon"><i class="fas fa-sun"></i></div>
                 <h4>Southern Zone</h4>
                 <p class="zone-regions">Mtwara, Lindi</p>
-                <div class="zone-badge">10 Projects</div>
+                {{-- <div class="zone-badge">10 Projects</div> --}}
             </div>
             <div class="zone-card" data-aos="zoom-in" data-aos-delay="400">
                 <div class="zone-icon"><i class="fas fa-city"></i></div>
                 <h4>Eastern (Coastal)</h4>
                 <p class="zone-regions">Dar es Salaam, Pwani, Morogoro</p>
-                <div class="zone-badge">20 Projects</div>
+                {{-- <div class="zone-badge">20 Projects</div> --}}
             </div>
             <div class="zone-card" data-aos="zoom-in" data-aos-delay="450">
                 <div class="zone-icon"><i class="fas fa-umbrella-beach"></i></div>
                 <h4>Zanzibar</h4>
                 <p class="zone-regions">Unguja, Pemba</p>
-                <div class="zone-badge">9 Projects</div>
+                {{-- <div class="zone-badge">9 Projects</div> --}}
             </div>
         </div>
     </div>
@@ -920,7 +741,7 @@
     .slide-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(90deg, rgba(10, 26, 10, 0.95) 0%, rgba(10, 26, 10, 0.7) 50%, transparent 100%);
+        background: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 100%);
         z-index: 1;
     }
 
@@ -1275,7 +1096,7 @@
     .image-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(180deg, transparent 50%, rgba(27, 94, 32, 0.9) 100%);
+        background: linear-gradient(180deg, transparent 50%, rgba(0, 0, 0, 0.85) 100%);
         display: flex;
         align-items: flex-end;
         justify-content: center;
@@ -1883,7 +1704,7 @@
     .team-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(to bottom, transparent 40%, rgba(27, 94, 32, 0.9) 100%);
+        background: linear-gradient(to bottom, transparent 40%, rgba(0, 0, 0, 0.85) 100%);
         display: flex;
         align-items: flex-end;
         justify-content: center;
@@ -2258,9 +2079,9 @@
 
             .slide-overlay {
         background: linear-gradient(180deg,
-            rgba(10, 26, 10, 0.5) 0%,
-            rgba(10, 26, 10, 0.75) 40%,
-            rgba(10, 26, 10, 0.9) 100%
+            rgba(0, 0, 0, 0.3) 0%,
+            rgba(0, 0, 0, 0.5) 40%,
+            rgba(0, 0, 0, 0.6) 100%
         );
     }
 
@@ -2458,9 +2279,9 @@
     }
        .slide-overlay {
         background: linear-gradient(180deg,
-            rgba(10, 26, 10, 0.4) 0%,
-            rgba(10, 26, 10, 0.7) 30%,
-            rgba(10, 26, 10, 0.95) 100%
+            rgba(0, 0, 0, 0.3) 0%,
+            rgba(0, 0, 0, 0.5) 30%,
+            rgba(0, 0, 0, 0.7) 100%
         );
     }
 

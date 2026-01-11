@@ -215,63 +215,6 @@
     </div>
 </section>
 
-<!-- Impact Stats Section -->
-<section class="stats-section section-spacing">
-    <div class="container">
-        <div class="section-header" data-aos="fade-up">
-            <span class="section-label">Our Impact</span>
-            <h2 class="section-title">Transforming Tanzania's Future</h2>
-            <p class="section-description">Numbers that tell our story of change and progress</p>
-        </div>
-
-        <div class="stats-grid">
-            <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="stat-icon">
-                    <i class="fas fa-tree"></i>
-                </div>
-                <div class="stat-content">
-                    <div class="stat-number counter" data-target="500000" data-duration="2000">0</div>
-                    <div class="stat-label">Trees Planted</div>
-                    <div class="stat-desc">Restoring Tanzania's forest cover</div>
-                </div>
-            </div>
-
-            <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
-                <div class="stat-icon">
-                    <i class="fas fa-home"></i>
-                </div>
-                <div class="stat-content">
-                    <div class="stat-number counter" data-target="50000" data-duration="2000">0</div>
-                    <div class="stat-label">Households Served</div>
-                    <div class="stat-desc">With clean energy solutions</div>
-                </div>
-            </div>
-
-            <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
-                <div class="stat-icon">
-                    <i class="fas fa-users"></i>
-                </div>
-                <div class="stat-content">
-                    <div class="stat-number counter" data-target="10000" data-duration="2000">0</div>
-                    <div class="stat-label">Farmers Trained</div>
-                    <div class="stat-desc">In climate-smart agriculture</div>
-                </div>
-            </div>
-
-            <div class="stat-card" data-aos="fade-up" data-aos-delay="400">
-                <div class="stat-icon">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
-                <div class="stat-content">
-                    <div class="stat-number counter" data-target="200" data-duration="1500">0</div>
-                    <div class="stat-label">Climate Clubs</div>
-                    <div class="stat-desc">In schools and universities</div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- Strategic Frameworks Section -->
 <section class="frameworks-section section-spacing">
     <div class="container">
@@ -314,74 +257,6 @@
     </div>
 </section>
 
-<!-- Urgency Section with Cards -->
-<section class="urgency-section section-spacing">
-    <div class="container">
-        <div class="section-header" data-aos="fade-up">
-            <span class="section-label">The Challenge</span>
-            <h2 class="section-title">Tanzania at a Critical Crossroads</h2>
-            <p class="section-description">Rising temperatures, droughts, floods, and land degradation threaten our future. The time to act is now.</p>
-        </div>
-        <div class="urgency-grid">
-            <div class="urgency-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="urgency-card-header">
-                    <div class="urgency-icon">
-                        <i class="fas fa-tree"></i>
-                    </div>
-                    <h3>Forest Crisis</h3>
-                </div>
-                <div class="urgency-content">
-                    <div class="urgency-stat counter" data-target="400000" data-duration="2000">0</div>
-                    <p class="urgency-label">Hectares lost annually</p>
-                    <p class="urgency-detail">38% of forest cover destroyed, one of Africa's highest deforestation rates</p>
-                </div>
-            </div>
-            <div class="urgency-card" data-aos="fade-up" data-aos-delay="200">
-                <div class="urgency-card-header">
-                    <div class="urgency-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Economic Impact</h3>
-                </div>
-                <div class="urgency-content">
-                    <div class="urgency-stat counter" data-target="4" data-duration="1500">0</div>
-                    <p class="urgency-label">GDP reduction by 2050</p>
-                    <p class="urgency-detail">Could push 2.6 million Tanzanians into poverty without action</p>
-                </div>
-            </div>
-            <div class="urgency-card" data-aos="fade-up" data-aos-delay="300">
-                <div class="urgency-card-header">
-                    <div class="urgency-icon">
-                        <i class="fas fa-heartbeat"></i>
-                    </div>
-                    <h3>Health Crisis</h3>
-                </div>
-                <div class="urgency-content">
-                    <div class="urgency-stat counter" data-target="92" data-duration="1500">0</div>
-                    <p class="urgency-label">Use biomass fuels</p>
-                    <p class="urgency-detail">Driving respiratory illness, waterborne diseases, and heat stress</p>
-                </div>
-            </div>
-            <div class="urgency-card" data-aos="fade-up" data-aos-delay="400">
-                <div class="urgency-card-header">
-                    <div class="urgency-icon">
-                        <i class="fas fa-temperature-high"></i>
-                    </div>
-                    <h3>Climate Change</h3>
-                </div>
-                <div class="urgency-content">
-                    <div class="urgency-stat counter" data-target="1.2">0</div>
-                    <p class="urgency-label">Temperature rise</p>
-                    <p class="urgency-detail">Intensifying droughts, floods, and threatening food security</p>
-                </div>
-            </div>
-        </div>
-        <div class="urgency-quote" data-aos="fade-up" data-aos-delay="500">
-            <i class="fas fa-quote-left"></i>
-            <p>"Sustainability is no longer a choice — it is <strong>essential for economic stability, social wellbeing, and long-term national security</strong>."</p>
-        </div>
-    </div>
-</section>
 
 <!-- Our Work Areas with Interactive Tabs -->
 <section class="work-areas-section section-spacing">
@@ -918,7 +793,7 @@
     .slide-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(90deg, rgba(10, 26, 10, 0.95) 0%, rgba(10, 26, 10, 0.7) 50%, transparent 100%);
+        background: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 100%);
         z-index: 1;
     }
 
@@ -1273,7 +1148,7 @@
     .image-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(180deg, transparent 50%, rgba(27, 94, 32, 0.9) 100%);
+        background: linear-gradient(180deg, transparent 50%, rgba(0, 0, 0, 0.85) 100%);
         display: flex;
         align-items: flex-end;
         justify-content: center;
@@ -1881,7 +1756,7 @@
     .team-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(to bottom, transparent 40%, rgba(27, 94, 32, 0.9) 100%);
+        background: linear-gradient(to bottom, transparent 40%, rgba(0, 0, 0, 0.85) 100%);
         display: flex;
         align-items: flex-end;
         justify-content: center;
@@ -2256,9 +2131,9 @@
 
             .slide-overlay {
         background: linear-gradient(180deg,
-            rgba(10, 26, 10, 0.5) 0%,
-            rgba(10, 26, 10, 0.75) 40%,
-            rgba(10, 26, 10, 0.9) 100%
+            rgba(0, 0, 0, 0.3) 0%,
+            rgba(0, 0, 0, 0.5) 40%,
+            rgba(0, 0, 0, 0.6) 100%
         );
     }
 
@@ -2456,9 +2331,9 @@
     }
        .slide-overlay {
         background: linear-gradient(180deg,
-            rgba(10, 26, 10, 0.4) 0%,
-            rgba(10, 26, 10, 0.7) 30%,
-            rgba(10, 26, 10, 0.95) 100%
+            rgba(0, 0, 0, 0.3) 0%,
+            rgba(0, 0, 0, 0.5) 30%,
+            rgba(0, 0, 0, 0.7) 100%
         );
     }
 

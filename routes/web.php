@@ -26,5 +26,6 @@ Route::prefix('GPP')->group(function (){
    Route::get('ourStory', [App\Http\Controllers\GPPController::class, 'ourStory'])->name('ourStory');
    Route::get('mission_vision', [App\Http\Controllers\GPPController::class, 'mission_vision'])->name('mission_vision');
    Route::get('ourTeam', [App\Http\Controllers\GPPController::class, 'ourTeam'])->name('ourTeam');
+   Route::get('gallery', [App\Http\Controllers\GPPController::class, 'gallery'])->name('gallery');
 
 });

@@ -405,7 +405,7 @@
     .hero-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(135deg, rgba(27, 94, 32, 0.5), rgba(46, 125, 50, 0.6));
+        background: rgba(0, 0, 0, 0.3);
     }
 
     .hero-content {

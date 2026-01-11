@@ -466,7 +466,7 @@
     .hero-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(135deg, rgba(27, 94, 32, 0.5), rgba(46, 125, 50, 0.6));
+        background: rgba(0, 0, 0, 0.3);
     }
 
     .hero-content {
@@ -1212,7 +1212,7 @@
         bottom: 0;
         left: 0;
         right: 0;
-        background: linear-gradient(to top, rgba(27, 94, 32, 0.9), transparent);
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent);
         color: white;
         padding: 30px;
         text-align: center;
@@ -1315,7 +1315,7 @@
     .vm-cta {
         position: relative;
         padding: 100px 0;
-        background: linear-gradient(rgba(27, 94, 32, 0.95), rgba(46, 125, 50, 0.95)),
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
                     url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1920');
         background-size: cover;
         background-position: center;
@@ -1326,7 +1326,7 @@
     .cta-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(135deg, rgba(27, 94, 32, 0.9), rgba(46, 125, 50, 0.8));
+        background: rgba(0, 0, 0, 0.7);
     }
 
     .cta-content {

@@ -134,62 +134,6 @@
     </div>
 </section>
 
-<!-- Stats Section -->
-<section class="stats-section">
-    <div class="stats-overlay"></div>
-    <div class="container">
-        <div class="section-header text-center" data-aos="fade-up">
-            <span class="section-tag">By The Numbers</span>
-            <h2 class="section-title">Our Impact in Numbers</h2>
-            <p class="section-subtitle">The measurable difference we've made across Tanzania</p>
-        </div>
-
-        <div class="stats-grid">
-            <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
-                <i class="fas fa-tree"></i>
-                <div class="stat-number counter" data-target="1000000" data-duration="2000">0</div>
-                <div class="stat-label">Hectares to Restore</div>
-                <p class="stat-description">Target for ecosystem restoration</p>
-            </div>
-
-            <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
-                <i class="fas fa-users"></i>
-                <div class="stat-number counter" data-target="50000" data-duration="2000">0</div>
-                <div class="stat-label">Households Impacted</div>
-                <p class="stat-description">Through our community programs</p>
-            </div>
-
-            <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
-                <i class="fas fa-graduation-cap"></i>
-                <div class="stat-number counter" data-target="200" data-duration="1500">0</div>
-                <div class="stat-label">Climate Clubs</div>
-                <p class="stat-description">In schools and universities</p>
-            </div>
-
-            <div class="stat-card" data-aos="zoom-in" data-aos-delay="400">
-                <i class="fas fa-solar-panel"></i>
-                <div class="stat-number counter" data-target="50000" data-duration="2000">0</div>
-                <div class="stat-label">Households with Clean Energy</div>
-                <p class="stat-description">Using renewable energy solutions</p>
-            </div>
-
-            <div class="stat-card" data-aos="zoom-in" data-aos-delay="500">
-                <i class="fas fa-seedling"></i>
-                <div class="stat-number counter" data-target="2000000000" data-duration="2500">0</div>
-                <div class="stat-label">Tonnes of Carbon Stored</div>
-                <p class="stat-description">In Tanzania's protected forests</p>
-            </div>
-
-            <div class="stat-card" data-aos="zoom-in" data-aos-delay="600">
-                <i class="fas fa-fire"></i>
-                <div class="stat-number counter" data-target="92" data-duration="1500">0</div>
-                <div class="stat-label">% Rely on Biomass</div>
-                <p class="stat-description">Tanzanians using biomass fuels</p>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- Mission, Vision, Values -->
 <section class="mvv-section">
     <div class="container">
@@ -564,7 +508,7 @@
                 <a href="{{ route('donate') }}" class="btn-cta primary">
                     <i class="fas fa-hand-holding-heart"></i> Support Our Work
                 </a>
-                
+
                 <a href="{{ route('contact') }}" class="btn-cta tertiary">
                     <i class="fas fa-envelope"></i> Get In Touch
                 </a>
@@ -599,7 +543,7 @@
     .hero-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(135deg, rgba(46, 125, 50, 0.4), rgba(27, 94, 32, 0.6));
+        background: rgba(0, 0, 0, 0.3);
     }
 
     .hero-content {
@@ -726,7 +670,7 @@
     .stats-section {
         position: relative;
         padding: 100px 0;
-        background: linear-gradient(rgba(27, 94, 32, 0.95), rgba(46, 125, 50, 0.95)),
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
                     url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1920');
         background-size: cover;
         background-position: center;
@@ -737,7 +681,7 @@
     .stats-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(135deg, rgba(27, 94, 32, 0.9), rgba(46, 125, 50, 0.8));
+        background: rgba(0, 0, 0, 0.7);
     }
 
     .stats-section .container {
@@ -1187,7 +1131,7 @@
     .team-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(to bottom, transparent, rgba(46, 125, 50, 0.95));
+        background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.85));
         display: flex;
         align-items: flex-end;
         justify-content: center;
@@ -1294,7 +1238,7 @@
     .story-cta-section {
         position: relative;
         padding: 100px 0;
-        background: linear-gradient(rgba(27, 94, 32, 0.95), rgba(46, 125, 50, 0.95)),
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
                     url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1920');
         background-size: cover;
         background-position: center;
@@ -1305,7 +1249,7 @@
     .cta-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(135deg, rgba(27, 94, 32, 0.9), rgba(46, 125, 50, 0.8));
+        background: rgba(0, 0, 0, 0.7);
     }
 
     .cta-content {
