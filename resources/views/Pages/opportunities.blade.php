@@ -475,10 +475,12 @@
         </div>
 
         <div class="partnership-cta" data-aos="fade-up">
-            <a href="mailto:partnership@gpp.org?subject=Partnership Inquiry&body=Organization Name:%0D%0AInterested in:%0D%0ABrief Description:" class="btn-partnership">
+            <x-protected-email email="partnership@gpp.org" subject="Partnership Inquiry" body="Organization Name:
+Interested in:
+Brief Description:" :link="true" class="btn-partnership">
                 <i class="fas fa-envelope"></i> Contact for Partnership
-            </a>
-            <p class="cta-note">Clicking this button will open your email client pre-addressed to partnership@gpp.org</p>
+            </x-protected-email>
+            <p class="cta-note">Clicking this button will open your email client pre-addressed to our partnerships inbox</p>
         </div>
     </div>
 </section>
@@ -499,9 +501,7 @@
                 </div>
                 <h3>Email Inquiries</h3>
                 <p>For general questions about opportunities or application process:</p>
-                <a href="mailto:info@greenplanetplan.org" class="inquiry-email">
-                    <i class="fas fa-envelope"></i> info@greenplanetplan.org
-                </a>
+                <x-protected-email email="info@greenplanetplan.org" icon="fas fa-envelope" :link="true" class="inquiry-email" />
             </div>
 
             <div class="inquiry-card">
@@ -529,9 +529,9 @@
         </div>
 
         <div class="inquiry-cta" data-aos="fade-up">
-            <a href="mailto:info@greenplanetplan.org" class="btn-inquiry">
+            <x-protected-email email="info@greenplanetplan.org" :link="true" class="btn-inquiry">
                 <i class="fas fa-envelope"></i> Send an Inquiry
-            </a>
+            </x-protected-email>
             <p class="cta-note">Include your name, contact details, and specify which opportunity you're inquiring about</p>
         </div>
     </div>

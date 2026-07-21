@@ -443,7 +443,7 @@
                         </li>
                         <li>
                             <i class="fas fa-envelope"></i>
-                            <span>info@greenplanetplan.or.tz</span>
+                            <x-protected-email email="info@greenplanetplan.or.tz" />
                         </li>
                         <li>
                             <i class="fas fa-phone"></i>

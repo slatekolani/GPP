@@ -65,10 +65,10 @@
                     </div>
                 </div>
                 <div class="director-contact">
-                    <a href="mailto:info@greenplanetplan.or.tz" class="contact-link">
+                    <x-protected-email email="info@greenplanetplan.or.tz" :link="true" class="contact-link">
                         <i class="fas fa-envelope"></i>
                         <span>Email Executive Director</span>
-                    </a>
+                    </x-protected-email>
                 </div>
             </div>
         </div>

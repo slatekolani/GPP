@@ -115,12 +115,10 @@
                         </div>
                         <div class="contact-details">
                             <h3>Email</h3>
-                            <a href="mailto:info@greenplanetplan.org" class="contact-link">
-                                info@greenplanetplan.or.tz
-                            </a>
+                            <x-protected-email email="info@greenplanetplan.org" text="info@greenplanetplan.or.tz" :link="true" class="contact-link" />
                             <div class="contact-sub">
                                 <strong>For partnerships:</strong>
-                                <a href="mailto:partnerships@greenplanetplan.or.tz">partnerships@greenplanetplan.or.tz</a>
+                                <x-protected-email email="partnerships@greenplanetplan.or.tz" :link="true" />
                             </div>
 
                         </div>
@@ -239,7 +237,7 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    <p>For partnership inquiries, please email <strong>partnership@gpp.org</strong> with details about your organization and proposed collaboration. Include your organization's name, contact person, and area of interest. Our Partnerships Manager will respond within 2 business days.</p>
+                    <p>For partnership inquiries, please email <strong><x-protected-email email="partnership@gpp.org" /></strong> with details about your organization and proposed collaboration. Include your organization's name, contact person, and area of interest. Our Partnerships Manager will respond within 2 business days.</p>
                 </div>
             </div>
 
@@ -249,7 +247,7 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    <p>Visit our <a href="{{ route('opportunities') }}">Opportunities page</a> for current volunteer openings. You can also email <strong>volunteer@greenplanetplan.org</strong> with your area of interest, skills, and availability. We offer both field-based and digital volunteering opportunities.</p>
+                    <p>Visit our <a href="{{ route('opportunities') }}">Opportunities page</a> for current volunteer openings. You can also email <strong><x-protected-email email="volunteer@greenplanetplan.org" /></strong> with your area of interest, skills, and availability. We offer both field-based and digital volunteering opportunities.</p>
                 </div>
             </div>
 
@@ -259,7 +257,7 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    <p>When inquiring about donations, please specify whether you're interested in one-time donation, recurring giving, corporate CSR, or project-specific funding. Include your contact information and any specific projects you're interested in supporting. Email <strong>donations@greenplanetplan.org</strong> for personalized assistance.</p>
+                    <p>When inquiring about donations, please specify whether you're interested in one-time donation, recurring giving, corporate CSR, or project-specific funding. Include your contact information and any specific projects you're interested in supporting. Email <strong><x-protected-email email="donations@greenplanetplan.org" /></strong> for personalized assistance.</p>
                 </div>
             </div>
 
@@ -269,7 +267,7 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    <p>Yes! Our head office at Mlimani City, Dar es Salaam is open for visits by appointment. Please email <strong>info@greenplanetplan.org</strong> or call +255 677 462 771 to schedule an appointment. Walk-ins are welcome during office hours, but appointments ensure the right team member is available to assist you.</p>
+                    <p>Yes! Our head office at Mlimani City, Dar es Salaam is open for visits by appointment. Please email <strong><x-protected-email email="info@greenplanetplan.org" /></strong> or call +255 677 462 771 to schedule an appointment. Walk-ins are welcome during office hours, but appointments ensure the right team member is available to assist you.</p>
                 </div>
             </div>
 
@@ -293,9 +291,9 @@
             <h2>Let's Work Together for a Greener Future</h2>
             <p>Whether you want to partner with us, volunteer, donate, or simply learn more, we're here to connect and collaborate.</p>
             <div class="cta-buttons">
-                <a href="mailto:info@greenplanetplan.or.tz" class="btn-cta primary">
+                <x-protected-email email="info@greenplanetplan.or.tz" :link="true" class="btn-cta primary">
                     <i class="fas fa-envelope"></i> Email Us Now
-                </a>
+                </x-protected-email>
                 <a href="tel:+255677462771" class="btn-cta secondary">
                     <i class="fas fa-phone-alt"></i> Call Us Today
                 </a>

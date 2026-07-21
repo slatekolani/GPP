@@ -645,7 +645,7 @@
                     <i class="fas fa-envelope"></i>
                     <div>
                         <strong>Email Us</strong>
-                        <span>info@greenplanetplan.org</span>
+                        <x-protected-email email="info@greenplanetplan.org" />
                     </div>
                 </div>
                 <div class="contact-item">

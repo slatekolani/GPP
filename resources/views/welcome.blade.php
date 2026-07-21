@@ -62,6 +62,31 @@
     <!-- Local JavaScript -->
     <script src="{{ asset('js/app.js') }}"></script>
 
+    <!-- Email addresses are decoded client-side to stop bots that scrape raw HTML from harvesting them -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('.protected-email').forEach(function (el) {
+                try {
+                    var data = JSON.parse(atob(el.getAttribute('data-mail')));
+                    if (!el.innerHTML.trim()) {
+                        var html = '';
+                        if (data.icon) html += '<i class="' + data.icon + '"></i> ';
+                        html += (data.text || data.email);
+                        el.innerHTML = html;
+                    }
+                    if (el.tagName === 'A') {
+                        var mailto = 'mailto:' + data.email;
+                        var params = [];
+                        if (data.subject) params.push('subject=' + encodeURIComponent(data.subject));
+                        if (data.body) params.push('body=' + encodeURIComponent(data.body));
+                        if (params.length) mailto += '?' + params.join('&');
+                        el.setAttribute('href', mailto);
+                    }
+                } catch (e) {}
+            });
+        });
+    </script>
+
     @stack('scripts')
 </body>
 </html>

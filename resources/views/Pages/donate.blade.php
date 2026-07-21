@@ -264,7 +264,7 @@
                     <h4>Security & Confirmation:</h4>
                     <ul>
                         <li>Always save your transaction confirmation message</li>
-                        <li>Send screenshot of confirmation to <strong>info@greenplanetplan.or.tz</strong></li>
+                        <li>Send screenshot of confirmation to <strong><x-protected-email email="info@greenplanetplan.or.tz" /></strong></li>
                         <li>For large donations (>1,000,000 TZS), please contact us first</li>
                     </ul>
                 </div>
@@ -332,7 +332,7 @@
                         <i class="fas fa-envelope"></i>
                         <div>
                             <strong>Email</strong>
-                            <a href="mailto:partnerships@greenplanetplan.or.tz">partnerships@greenplanetplan.or.tz</a>
+                            <x-protected-email email="partnerships@greenplanetplan.or.tz" :link="true" />
                         </div>
                     </div>
                     <div class="contact-item">
@@ -363,9 +363,9 @@
                 <a href="#mobile-money" class="btn-cta secondary">
                     <i class="fas fa-mobile-alt"></i> Mobile Money
                 </a>
-                <a href="mailto:donations@greenplanetplan.org" class="btn-cta tertiary">
+                <x-protected-email email="donations@greenplanetplan.org" :link="true" class="btn-cta tertiary">
                     <i class="fas fa-question-circle"></i> Need Help?
-                </a>
+                </x-protected-email>
             </div>
         </div>
     </div>
